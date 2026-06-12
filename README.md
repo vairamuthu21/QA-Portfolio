@@ -13,10 +13,8 @@ A personal portfolio website showcasing QA Automation skills, work experience, a
 ```
 portfolio/
 ├── index.html          # Main portfolio page
-├── css/
-│   └── styles.css      # All styles (nav, hero, skills, projects, footer)
-├── js/
-│   └── main.js         # Custom cursor, scroll animations, active nav
+├── styles.css      # All styles (nav, hero, skills, projects, footer)
+├── main.js         # Custom cursor, scroll animations, active nav
 └── README.md           # This file
 ```
 
