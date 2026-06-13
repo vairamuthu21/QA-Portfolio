@@ -1,93 +1,116 @@
 # Vairamuthu M — QA Automation Engineer Portfolio
 
-A personal portfolio website showcasing QA Automation skills, work experience, and projects. Built with pure HTML, CSS, and vanilla JavaScript — no frameworks, no dependencies.
-
-## 🔗 Live Demo
-
-> Open `index.html` in any browser — no server needed.
+A clean, responsive personal portfolio website built with vanilla HTML, CSS, and JavaScript — inspired by the bold creative-visual portfolio design style.
 
 ---
 
-## 🗂️ Project Structure
+## 🖥️ Live Preview
+
+> Open `index.html` directly in your browser, **or** host it on GitHub Pages (instructions below).
+
+---
+
+## 📁 Project Structure
 
 ```
 portfolio/
-├── index.html          # Main portfolio page
-├── styles.css      # All styles (nav, hero, skills, projects, footer)
-├── main.js         # Custom cursor, scroll animations, active nav
-└── README.md           # This file
+├── index.html                  ← Main HTML (all sections)
+├── assets/
+│   ├── css/
+│   │   └── style.css           ← All styles & responsive rules
+│   ├── js/
+│   │   └── main.js             ← Nav active state, scroll reveal, custom cursor
+│   └── images/
+│       ├── hero-photo.jpg      ← B&W hero photo (auto-blends with yellow bg)
+│       └── about-photo.jpg     ← B&W about/project photo
+└── README.md
 ```
 
 ---
 
 ## ✨ Features
 
-- **Custom Cursor** — Yellow dot + animated ring with hover scaling effect
-- **Dark Navigation Bar** — Pill-shaped active state, LinkedIn & GitHub buttons
-- **QA Automation Hero** — Big bold title "QA AUTOMATION ENGINEER" with blended photo
-- **Working Experience Cards** — Clean separated cards with yellow date badges
-- **QA Skills Section** — Dark card layout with Playwright & QA competencies grid
-- **Projects with Photo Blend** — Randy Fahmi-inspired design: grayscale person photo blended into yellow project header
-- **"LET'S CONNECT" Footer** — Bold uppercase contact section with nav grid
-- **Scroll Animations** — Intersection Observer for fade-in reveals
-- **Active Nav Highlighting** — Section tracking on scroll
+- **Exact reference design** — light gray `#e1e1e1` background, bold yellow `#f2ab1f` accent
+- **Dark navbar** with pill-shaped LinkedIn (blue) & GitHub (outline) buttons; active link highlights yellow on scroll
+- **Custom yellow cursor** with smooth lagging ring that grows on hover
+- **Hero section** — "QA AUTOMATION ENGINEER" big title, "Portfolio" badge, B&W photo on yellow rectangle
+- **About section** — B&W photo with yellow lower-half bg, contact card, education, skills pills
+- **Working Experience** — separate white-background section, full-width cards with yellow date badge (right-aligned)
+- **QA Skills** — dark panel (`#1e1e2e`) with 2-column cards, yellow left-border accent, yellow titles
+- **Projects** — yellow card-top with B&W photo bleeding out (no background, `mix-blend-mode: multiply`)
+- **Table of Content** — ghost watermark title, 4 yellow rounded icon cards
+- **Certifications** — 3-column white cards
+- **Contact footer** — dark bg, "LET'S CONNECT." heading, GitHub (yellow) + LinkedIn (blue) big pill buttons
+- **Scroll reveal** animations with stagger
+- **Fully responsive** — collapses gracefully on mobile
+
+---
+
+## 🚀 Deploy to GitHub Pages
+
+### Step 1 — Create a GitHub repository
+
+1. Go to [github.com](https://github.com) and sign in
+2. Click **New repository**
+3. Name it: `portfolio` (or `vairamuthu21.github.io` for a root URL)
+4. Set it to **Public**
+5. Click **Create repository**
+
+### Step 2 — Push the files
+
+Open terminal / Git Bash in the `portfolio/` folder:
+
+```bash
+git init
+git add .
+git commit -m "Initial portfolio commit"
+git branch -M main
+git remote add origin https://github.com/vairamuthu21/portfolio.git
+git push -u origin main
+```
+
+### Step 3 — Enable GitHub Pages
+
+1. Go to your repository on GitHub
+2. Click **Settings** → **Pages**
+3. Under **Source**, select branch: `main`, folder: `/ (root)`
+4. Click **Save**
+
+Your site will be live at:
+```
+https://vairamuthu21.github.io/portfolio/
+```
+(Takes ~1–2 minutes to go live after enabling)
+
+---
+
+## 🎨 Customisation
+
+| What to change | Where |
+|---|---|
+| Your name, bio, email | `index.html` — About section |
+| LinkedIn URL | `index.html` — nav + contact footer |
+| GitHub URL | `index.html` — nav + contact footer (already set to `vairamuthu21`) |
+| Colors | `assets/css/style.css` — `:root` variables |
+| Add a project | `index.html` — duplicate a `.proj-card` block |
+| Add a certification | `index.html` — duplicate a `.cert-card` block |
+| Photos | Replace `assets/images/hero-photo.jpg` and `about-photo.jpg` |
 
 ---
 
 ## 🛠️ Tech Stack
 
-| Technology | Usage |
-|------------|-------|
-| HTML5 | Semantic structure |
-| CSS3 | Custom properties, Grid, Flexbox, mix-blend-mode |
-| Vanilla JS | Cursor, scroll observer, nav state |
-| Google Fonts | Nunito + Space Mono |
+- **HTML5** — semantic, single-page
+- **CSS3** — custom properties, grid, flexbox, blend modes, animations
+- **Vanilla JavaScript** — IntersectionObserver, custom cursor, smooth scroll
+- **Google Fonts** — Nunito (body) + Space Mono (code/mono)
 
 ---
 
-## 🎨 Design Tokens
+## 📄 License
 
-| Token | Value | Usage |
-|-------|-------|-------|
-| `--yellow` | `#f2ab1f` | Accent, badges, cards |
-| `--dark` | `#1a1a1a` | Body text, nav bg |
-| `--card-bg` | `#2a2a2a` | Skills section dark cards |
-| `--bg` | `#e8e8e8` | Page background |
+MIT — free to use and adapt for personal portfolios.
 
 ---
 
-## 🚀 Deploying to GitHub Pages
-
-1. Push this folder to a GitHub repository
-2. Go to **Settings → Pages**
-3. Source: **Deploy from a branch → main → / (root)**
-4. Your site will be live at `https://yourusername.github.io/portfolio/`
-
----
-
-## 📁 How to Push to GitHub
-
-```bash
-# Initialize repo (if not already)
-git init
-git add .
-git commit -m "Initial portfolio commit"
-
-# Add remote and push
-git remote add origin https://github.com/vairamuthu21/portfolio.git
-git branch -M main
-git push -u origin main
-```
-
----
-
-## 📬 Contact
-
-- **Email:** Vairamuthu902544@gmail.com
-- **Phone:** +91 9025447300
-- **GitHub:** [github.com/vairamuthu21](https://github.com/vairamuthu21)
-- **Location:** Chennai, Tamil Nadu
-
----
-
-*Designed & Built by **Vairamuthu M** · QA Automation Engineer · 2025*
+*Built by Vairamuthu M — QA Automation Engineer, Chennai 2025*
